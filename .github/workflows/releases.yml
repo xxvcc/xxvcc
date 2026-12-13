@@ -1,0 +1,41 @@
+name: Profile releases
+
+on:
+  schedule:
+    - cron: '27 16 * * *'  # 00:27 Asia/Shanghai
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-releases
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.repository == 'xxvcc/xxvcc' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - name: Test stable and preview release selection
+        run: python3 -B scripts/test_releases.py
+      - name: Read the latest published versions
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 -B scripts/releases.py
+      - name: Commit changed version links
+        shell: bash
+        run: |
+          set -euo pipefail
+          if git diff --quiet -- README.md; then
+            printf '%s\n' 'No new versions.'
+            exit 0
+          fi
+          git diff --check -- README.md
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- README.md
+          git commit -m 'Refresh profile release links' -- README.md
+          git push origin HEAD:refs/heads/main

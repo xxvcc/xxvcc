@@ -3,12 +3,20 @@
   <img src="./chime.webp" alt="XXV.CC · 有事，叮一声。" width="100%">
 </picture>
 
-我不想一直盯着任务窗口，就写了 [Codex Chime · 叮咚](https://github.com/xxvcc/codex-chime)。任务完成响一声，等我回复响两声。
+<!-- releases:start -->
+Codex 任务完成响一声，等你回复响两声。<br>**[安装叮咚](https://marketplace.visualstudio.com/items?itemName=Longlan.codex-chime)** · [源码](https://github.com/xxvcc/codex-chime) · [v1.1.0](https://github.com/xxvcc/codex-chime/releases/tag/v1.1.0)　VS Code (Win)
 
-### 我用这三个工具管理 VPS
+### 我的开源工具箱
 
-- [linux-temp-admin](https://github.com/xxvcc/linux-temp-admin) 为协作者创建临时 SSH 管理员账号，到期自动撤销。
-- [security-update-notify](https://github.com/xxvcc/security-update-notify) 自动安装安全更新，需要重启时通过 Telegram 或飞书提醒我。
-- [FlowGuard](https://github.com/xxvcc/flowguard) 在流量快用完时提醒我，也能限制出站网速。
+- [临时 SSH](https://github.com/xxvcc/linux-temp-admin)　到期自动撤权 · [v2.10.10](https://github.com/xxvcc/linux-temp-admin/releases/tag/v2.10.10)
+- [安全更新](https://github.com/xxvcc/security-update-notify)　装补丁并提醒重启 · [v3.3.3](https://github.com/xxvcc/security-update-notify/releases/tag/v3.3.3)
+- [流量管理](https://github.com/xxvcc/flowguard)　用量提醒与限速 · [v0.2.1](https://github.com/xxvcc/flowguard/releases/tag/v0.2.1)
+- [分线解析](https://github.com/xxvcc/cf-isp-dns)　同步 IP 到华为云 · [v0.4.0](https://github.com/xxvcc/cf-isp-dns/releases/tag/v0.4.0)
+- [X → Telegram](https://github.com/xxvcc/Tweet-Watcher-v2) · [预览 v0.3.0-beta.4](https://github.com/xxvcc/Tweet-Watcher-v2/releases/tag/v0.3.0-beta.4)
+<!-- releases:end -->
+
+<p align="center">
+  <img src="./assets/stack.png" width="420" alt="Go、Python、JavaScript、VS Code、Git、Linux、Docker、Nginx、Cloudflare">
+</p>
 
 ![贪吃蛇沿着我过去一年的 GitHub 贡献轨迹前进](https://raw.githubusercontent.com/xxvcc/xxvcc/profile-assets/snake.svg)
