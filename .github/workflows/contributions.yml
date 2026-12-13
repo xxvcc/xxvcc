@@ -1,0 +1,44 @@
+name: Contribution snake
+
+on:
+  schedule:
+    - cron: '17 16 * * *'  # 00:17 Asia/Shanghai
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: contribution-snake
+  cancel-in-progress: false
+
+jobs:
+  render:
+    if: github.repository == 'xxvcc/xxvcc' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - name: Render public contribution graph
+        run: python3 scripts/contributions.py "$RUNNER_TEMP/snake.svg"
+      - name: Publish the image on profile-assets
+        shell: bash
+        run: |
+          set -euo pipefail
+          if git ls-remote --exit-code --heads origin refs/heads/profile-assets; then
+            git fetch --no-tags --depth=1 origin refs/heads/profile-assets
+            git switch -c profile-assets FETCH_HEAD
+          else
+            test "$?" -eq 2
+            git switch --orphan profile-assets
+          fi
+          cp "$RUNNER_TEMP/snake.svg" snake.svg
+          git add -- snake.svg
+          if git diff --cached --quiet; then
+            printf '%s\n' 'Calendar unchanged.'
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh the public contribution snake'
+          git push origin HEAD:refs/heads/profile-assets
