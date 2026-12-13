@@ -1,0 +1,549 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="140" viewBox="0 0 1060 140" role="img">
+<title>XXV.CC · 过去一年的 GitHub 贡献轨迹</title>
+<style>
+.empty{fill:#888ba3;fill-opacity:.17}
+.snake{animation:walk 19.205s linear infinite both}
+@keyframes walk{
+0.00000%{transform:translate(-10px,130px)}
+11.97605%{transform:translate(390px,130px)}
+15.56886%{transform:translate(390px,10px)}
+16.16766%{transform:translate(410px,10px)}
+19.76048%{transform:translate(410px,130px)}
+20.35928%{transform:translate(430px,130px)}
+23.95210%{transform:translate(430px,10px)}
+26.94611%{transform:translate(530px,10px)}
+30.53892%{transform:translate(530px,130px)}
+31.13772%{transform:translate(550px,130px)}
+34.13174%{transform:translate(550px,30px)}
+34.73054%{transform:translate(570px,30px)}
+37.12575%{transform:translate(570px,110px)}
+37.72455%{transform:translate(590px,110px)}
+39.52096%{transform:translate(590px,50px)}
+40.11976%{transform:translate(610px,50px)}
+42.51497%{transform:translate(610px,130px)}
+43.11377%{transform:translate(630px,130px)}
+46.70659%{transform:translate(630px,10px)}
+47.30539%{transform:translate(650px,10px)}
+50.89820%{transform:translate(650px,130px)}
+51.49701%{transform:translate(670px,130px)}
+53.29341%{transform:translate(670px,70px)}
+53.89222%{transform:translate(690px,70px)}
+55.68862%{transform:translate(690px,130px)}
+56.28743%{transform:translate(710px,130px)}
+59.88024%{transform:translate(710px,10px)}
+61.67665%{transform:translate(770px,10px)}
+63.47305%{transform:translate(770px,70px)}
+64.67066%{transform:translate(810px,70px)}
+66.46707%{transform:translate(810px,130px)}
+67.06587%{transform:translate(830px,130px)}
+70.05988%{transform:translate(830px,30px)}
+71.25749%{transform:translate(870px,30px)}
+71.85629%{transform:translate(870px,50px)}
+72.45509%{transform:translate(890px,50px)}
+74.25150%{transform:translate(890px,110px)}
+74.85030%{transform:translate(910px,110px)}
+75.44910%{transform:translate(910px,90px)}
+78.44311%{transform:translate(1010px,90px)}
+79.64072%{transform:translate(1010px,50px)}
+80.23952%{transform:translate(1030px,50px)}
+81.43713%{transform:translate(1030px,10px)}
+89.82036%{transform:translate(1310px,10px)}
+100%{transform:translate(1310px,10px)}
+}
+@keyframes bite20{0%,11.67665%{opacity:1}11.97605%,94%{opacity:0}99%,100%{opacity:1}}
+@keyframes bite27{0%,15.86826%{opacity:1}16.16766%,94%{opacity:0}99%,100%{opacity:1}}
+@keyframes bite28{0%,16.46707%{opacity:1}16.76647%,94%{opacity:0}99%,100%{opacity:1}}
+@keyframes bite34{0%,20.05988%{opacity:1}20.35928%,94%{opacity:0}99%,100%{opacity:1}}
+@keyframes bite35{0%,20.65868%{opacity:1}20.95808%,94%{opacity:0}99%,100%{opacity:1}}
+@keyframes bite43{0%,25.44910%{opacity:1}25.74850%,94%{opacity:0}99%,100%{opacity:1}}
+@keyframes bite44{0%,26.04790%{opacity:1}26.34731%,94%{opacity:0}99%,100%{opacity:1}}
+@keyframes bite48{0%,28.44311%{opacity:1}28.74251%,94%{opacity:0}99%,100%{opacity:1}}
+@keyframes bite50{0%,29.64072%{opacity:1}29.94012%,94%{opacity:0}99%,100%{opacity:1}}
+@keyframes bite52{0%,30.83832%{opacity:1}31.13772%,94%{opacity:0}99%,100%{opacity:1}}
+@keyframes bite53{0%,31.43713%{opacity:1}31.73653%,94%{opacity:0}99%,100%{opacity:1}}
+@keyframes bite57{0%,33.83234%{opacity:1}34.13174%,94%{opacity:0}99%,100%{opacity:1}}
+@keyframes bite63{0%,37.42515%{opacity:1}37.72455%,94%{opacity:0}99%,100%{opacity:1}}
+@keyframes bite64{0%,38.02395%{opacity:1}38.32335%,94%{opacity:0}99%,100%{opacity:1}}
+@keyframes bite65{0%,38.62275%{opacity:1}38.92216%,94%{opacity:0}99%,100%{opacity:1}}
+@keyframes bite66{0%,39.22156%{opacity:1}39.52096%,94%{opacity:0}99%,100%{opacity:1}}
+@keyframes bite67{0%,39.82036%{opacity:1}40.11976%,94%{opacity:0}99%,100%{opacity:1}}
+@keyframes bite69{0%,41.01796%{opacity:1}41.31737%,94%{opacity:0}99%,100%{opacity:1}}
+@keyframes bite70{0%,41.61677%{opacity:1}41.91617%,94%{opacity:0}99%,100%{opacity:1}}
+@keyframes bite71{0%,42.21557%{opacity:1}42.51497%,94%{opacity:0}99%,100%{opacity:1}}
+@keyframes bite72{0%,42.81437%{opacity:1}43.11377%,94%{opacity:0}99%,100%{opacity:1}}
+@keyframes bite73{0%,43.41317%{opacity:1}43.71257%,94%{opacity:0}99%,100%{opacity:1}}
+@keyframes bite79{0%,47.00599%{opacity:1}47.30539%,94%{opacity:0}99%,100%{opacity:1}}
+@keyframes bite80{0%,47.60479%{opacity:1}47.90419%,94%{opacity:0}99%,100%{opacity:1}}
+@keyframes bite81{0%,48.20359%{opacity:1}48.50299%,94%{opacity:0}99%,100%{opacity:1}}
+@keyframes bite84{0%,50.00000%{opacity:1}50.29940%,94%{opacity:0}99%,100%{opacity:1}}
+@keyframes bite85{0%,50.59880%{opacity:1}50.89820%,94%{opacity:0}99%,100%{opacity:1}}
+@keyframes bite88{0%,52.39521%{opacity:1}52.69461%,94%{opacity:0}99%,100%{opacity:1}}
+@keyframes bite90{0%,53.59281%{opacity:1}53.89222%,94%{opacity:0}99%,100%{opacity:1}}
+@keyframes bite93{0%,55.38922%{opacity:1}55.68862%,94%{opacity:0}99%,100%{opacity:1}}
+@keyframes bite96{0%,57.18563%{opacity:1}57.48503%,94%{opacity:0}99%,100%{opacity:1}}
+@keyframes bite99{0%,58.98204%{opacity:1}59.28144%,94%{opacity:0}99%,100%{opacity:1}}
+@keyframes bite100{0%,59.58084%{opacity:1}59.88024%,94%{opacity:0}99%,100%{opacity:1}}
+@keyframes bite103{0%,61.37725%{opacity:1}61.67665%,94%{opacity:0}99%,100%{opacity:1}}
+@keyframes bite104{0%,61.97605%{opacity:1}62.27545%,94%{opacity:0}99%,100%{opacity:1}}
+@keyframes bite106{0%,63.17365%{opacity:1}63.47305%,94%{opacity:0}99%,100%{opacity:1}}
+@keyframes bite111{0%,66.16766%{opacity:1}66.46707%,94%{opacity:0}99%,100%{opacity:1}}
+@keyframes bite118{0%,70.35928%{opacity:1}70.65868%,94%{opacity:0}99%,100%{opacity:1}}
+@keyframes bite120{0%,71.55689%{opacity:1}71.85629%,94%{opacity:0}99%,100%{opacity:1}}
+@keyframes bite123{0%,73.35329%{opacity:1}73.65269%,94%{opacity:0}99%,100%{opacity:1}}
+@keyframes bite124{0%,73.95210%{opacity:1}74.25150%,94%{opacity:0}99%,100%{opacity:1}}
+@keyframes bite125{0%,74.55090%{opacity:1}74.85030%,94%{opacity:0}99%,100%{opacity:1}}
+@keyframes bite126{0%,75.14970%{opacity:1}75.44910%,94%{opacity:0}99%,100%{opacity:1}}
+@keyframes bite131{0%,78.14371%{opacity:1}78.44311%,94%{opacity:0}99%,100%{opacity:1}}
+@keyframes bite132{0%,78.74251%{opacity:1}79.04192%,94%{opacity:0}99%,100%{opacity:1}}
+@keyframes bite134{0%,79.94012%{opacity:1}80.23952%,94%{opacity:0}99%,100%{opacity:1}}
+@keyframes bite136{0%,81.13772%{opacity:1}81.43713%,94%{opacity:0}99%,100%{opacity:1}}
+@keyframes bite137{0%,81.73653%{opacity:1}82.03593%,94%{opacity:0}99%,100%{opacity:1}}
+@media(prefers-reduced-motion:reduce){.snake{display:none}.food{animation:none!important}}
+</style>
+<defs><rect id="cell" width="15" height="15" x="2.5" y="2.5" rx="4"/></defs>
+<use href="#cell" x="0" y="0" class="empty"/>
+<use href="#cell" x="0" y="20" class="empty"/>
+<use href="#cell" x="0" y="40" class="empty"/>
+<use href="#cell" x="0" y="60" class="empty"/>
+<use href="#cell" x="0" y="80" class="empty"/>
+<use href="#cell" x="0" y="100" class="empty"/>
+<use href="#cell" x="0" y="120" class="empty"/>
+<use href="#cell" x="20" y="0" class="empty"/>
+<use href="#cell" x="20" y="20" class="empty"/>
+<use href="#cell" x="20" y="40" class="empty"/>
+<use href="#cell" x="20" y="60" class="empty"/>
+<use href="#cell" x="20" y="80" class="empty"/>
+<use href="#cell" x="20" y="100" class="empty"/>
+<use href="#cell" x="20" y="120" class="empty"/>
+<use href="#cell" x="40" y="0" class="empty"/>
+<use href="#cell" x="40" y="20" class="empty"/>
+<use href="#cell" x="40" y="40" class="empty"/>
+<use href="#cell" x="40" y="60" class="empty"/>
+<use href="#cell" x="40" y="80" class="empty"/>
+<use href="#cell" x="40" y="100" class="empty"/>
+<use href="#cell" x="40" y="120" class="empty"/>
+<use href="#cell" x="60" y="0" class="empty"/>
+<use href="#cell" x="60" y="20" class="empty"/>
+<use href="#cell" x="60" y="40" class="empty"/>
+<use href="#cell" x="60" y="60" class="empty"/>
+<use href="#cell" x="60" y="80" class="empty"/>
+<use href="#cell" x="60" y="100" class="empty"/>
+<use href="#cell" x="60" y="120" class="empty"/>
+<use href="#cell" x="80" y="0" class="empty"/>
+<use href="#cell" x="80" y="20" class="empty"/>
+<use href="#cell" x="80" y="40" class="empty"/>
+<use href="#cell" x="80" y="60" class="empty"/>
+<use href="#cell" x="80" y="80" class="empty"/>
+<use href="#cell" x="80" y="100" class="empty"/>
+<use href="#cell" x="80" y="120" class="empty"/>
+<use href="#cell" x="100" y="0" class="empty"/>
+<use href="#cell" x="100" y="20" class="empty"/>
+<use href="#cell" x="100" y="40" class="empty"/>
+<use href="#cell" x="100" y="60" class="empty"/>
+<use href="#cell" x="100" y="80" class="empty"/>
+<use href="#cell" x="100" y="100" class="empty"/>
+<use href="#cell" x="100" y="120" class="empty"/>
+<use href="#cell" x="120" y="0" class="empty"/>
+<use href="#cell" x="120" y="20" class="empty"/>
+<use href="#cell" x="120" y="40" class="empty"/>
+<use href="#cell" x="120" y="60" class="empty"/>
+<use href="#cell" x="120" y="80" class="empty"/>
+<use href="#cell" x="120" y="100" class="empty"/>
+<use href="#cell" x="120" y="120" class="empty"/>
+<use href="#cell" x="140" y="0" class="empty"/>
+<use href="#cell" x="140" y="20" class="empty"/>
+<use href="#cell" x="140" y="40" class="empty"/>
+<use href="#cell" x="140" y="60" class="empty"/>
+<use href="#cell" x="140" y="80" class="empty"/>
+<use href="#cell" x="140" y="100" class="empty"/>
+<use href="#cell" x="140" y="120" class="empty"/>
+<use href="#cell" x="160" y="0" class="empty"/>
+<use href="#cell" x="160" y="20" class="empty"/>
+<use href="#cell" x="160" y="40" class="empty"/>
+<use href="#cell" x="160" y="60" class="empty"/>
+<use href="#cell" x="160" y="80" class="empty"/>
+<use href="#cell" x="160" y="100" class="empty"/>
+<use href="#cell" x="160" y="120" class="empty"/>
+<use href="#cell" x="180" y="0" class="empty"/>
+<use href="#cell" x="180" y="20" class="empty"/>
+<use href="#cell" x="180" y="40" class="empty"/>
+<use href="#cell" x="180" y="60" class="empty"/>
+<use href="#cell" x="180" y="80" class="empty"/>
+<use href="#cell" x="180" y="100" class="empty"/>
+<use href="#cell" x="180" y="120" class="empty"/>
+<use href="#cell" x="200" y="0" class="empty"/>
+<use href="#cell" x="200" y="20" class="empty"/>
+<use href="#cell" x="200" y="40" class="empty"/>
+<use href="#cell" x="200" y="60" class="empty"/>
+<use href="#cell" x="200" y="80" class="empty"/>
+<use href="#cell" x="200" y="100" class="empty"/>
+<use href="#cell" x="200" y="120" class="empty"/>
+<use href="#cell" x="220" y="0" class="empty"/>
+<use href="#cell" x="220" y="20" class="empty"/>
+<use href="#cell" x="220" y="40" class="empty"/>
+<use href="#cell" x="220" y="60" class="empty"/>
+<use href="#cell" x="220" y="80" class="empty"/>
+<use href="#cell" x="220" y="100" class="empty"/>
+<use href="#cell" x="220" y="120" class="empty"/>
+<use href="#cell" x="240" y="0" class="empty"/>
+<use href="#cell" x="240" y="20" class="empty"/>
+<use href="#cell" x="240" y="40" class="empty"/>
+<use href="#cell" x="240" y="60" class="empty"/>
+<use href="#cell" x="240" y="80" class="empty"/>
+<use href="#cell" x="240" y="100" class="empty"/>
+<use href="#cell" x="240" y="120" class="empty"/>
+<use href="#cell" x="260" y="0" class="empty"/>
+<use href="#cell" x="260" y="20" class="empty"/>
+<use href="#cell" x="260" y="40" class="empty"/>
+<use href="#cell" x="260" y="60" class="empty"/>
+<use href="#cell" x="260" y="80" class="empty"/>
+<use href="#cell" x="260" y="100" class="empty"/>
+<use href="#cell" x="260" y="120" class="empty"/>
+<use href="#cell" x="280" y="0" class="empty"/>
+<use href="#cell" x="280" y="20" class="empty"/>
+<use href="#cell" x="280" y="40" class="empty"/>
+<use href="#cell" x="280" y="60" class="empty"/>
+<use href="#cell" x="280" y="80" class="empty"/>
+<use href="#cell" x="280" y="100" class="empty"/>
+<use href="#cell" x="280" y="120" class="empty"/>
+<use href="#cell" x="300" y="0" class="empty"/>
+<use href="#cell" x="300" y="20" class="empty"/>
+<use href="#cell" x="300" y="40" class="empty"/>
+<use href="#cell" x="300" y="60" class="empty"/>
+<use href="#cell" x="300" y="80" class="empty"/>
+<use href="#cell" x="300" y="100" class="empty"/>
+<use href="#cell" x="300" y="120" class="empty"/>
+<use href="#cell" x="320" y="0" class="empty"/>
+<use href="#cell" x="320" y="20" class="empty"/>
+<use href="#cell" x="320" y="40" class="empty"/>
+<use href="#cell" x="320" y="60" class="empty"/>
+<use href="#cell" x="320" y="80" class="empty"/>
+<use href="#cell" x="320" y="100" class="empty"/>
+<use href="#cell" x="320" y="120" class="empty"/>
+<use href="#cell" x="340" y="0" class="empty"/>
+<use href="#cell" x="340" y="20" class="empty"/>
+<use href="#cell" x="340" y="40" class="empty"/>
+<use href="#cell" x="340" y="60" class="empty"/>
+<use href="#cell" x="340" y="80" class="empty"/>
+<use href="#cell" x="340" y="100" class="empty"/>
+<use href="#cell" x="340" y="120" class="empty"/>
+<use href="#cell" x="360" y="0" class="empty"/>
+<use href="#cell" x="360" y="20" class="empty"/>
+<use href="#cell" x="360" y="40" class="empty"/>
+<use href="#cell" x="360" y="60" class="empty"/>
+<use href="#cell" x="360" y="80" class="empty"/>
+<use href="#cell" x="360" y="100" class="empty"/>
+<use href="#cell" x="360" y="120" class="empty"/>
+<use href="#cell" x="380" y="0" class="empty"/>
+<use href="#cell" x="380" y="20" class="empty"/>
+<use href="#cell" x="380" y="40" class="empty"/>
+<use href="#cell" x="380" y="60" class="empty"/>
+<use href="#cell" x="380" y="80" class="empty"/>
+<use href="#cell" x="380" y="100" class="empty"/>
+<use href="#cell" x="380" y="120" class="empty"/>
+<use href="#cell" x="380" y="120" class="food" fill="#8265eb" style="animation:bite20 19.205s linear infinite"/>
+<use href="#cell" x="400" y="0" class="empty"/>
+<use href="#cell" x="400" y="0" class="food" fill="#a79af7" style="animation:bite27 19.205s linear infinite"/>
+<use href="#cell" x="400" y="20" class="empty"/>
+<use href="#cell" x="400" y="20" class="food" fill="#a79af7" style="animation:bite28 19.205s linear infinite"/>
+<use href="#cell" x="400" y="40" class="empty"/>
+<use href="#cell" x="400" y="60" class="empty"/>
+<use href="#cell" x="400" y="80" class="empty"/>
+<use href="#cell" x="400" y="100" class="empty"/>
+<use href="#cell" x="400" y="120" class="empty"/>
+<use href="#cell" x="420" y="0" class="empty"/>
+<use href="#cell" x="420" y="20" class="empty"/>
+<use href="#cell" x="420" y="40" class="empty"/>
+<use href="#cell" x="420" y="60" class="empty"/>
+<use href="#cell" x="420" y="80" class="empty"/>
+<use href="#cell" x="420" y="100" class="empty"/>
+<use href="#cell" x="420" y="100" class="food" fill="#a79af7" style="animation:bite35 19.205s linear infinite"/>
+<use href="#cell" x="420" y="120" class="empty"/>
+<use href="#cell" x="420" y="120" class="food" fill="#5951db" style="animation:bite34 19.205s linear infinite"/>
+<use href="#cell" x="440" y="0" class="empty"/>
+<use href="#cell" x="440" y="20" class="empty"/>
+<use href="#cell" x="440" y="40" class="empty"/>
+<use href="#cell" x="440" y="60" class="empty"/>
+<use href="#cell" x="440" y="80" class="empty"/>
+<use href="#cell" x="440" y="100" class="empty"/>
+<use href="#cell" x="440" y="120" class="empty"/>
+<use href="#cell" x="460" y="0" class="empty"/>
+<use href="#cell" x="460" y="20" class="empty"/>
+<use href="#cell" x="460" y="40" class="empty"/>
+<use href="#cell" x="460" y="60" class="empty"/>
+<use href="#cell" x="460" y="80" class="empty"/>
+<use href="#cell" x="460" y="100" class="empty"/>
+<use href="#cell" x="460" y="120" class="empty"/>
+<use href="#cell" x="480" y="0" class="empty"/>
+<use href="#cell" x="480" y="0" class="food" fill="#a79af7" style="animation:bite43 19.205s linear infinite"/>
+<use href="#cell" x="480" y="20" class="empty"/>
+<use href="#cell" x="480" y="40" class="empty"/>
+<use href="#cell" x="480" y="60" class="empty"/>
+<use href="#cell" x="480" y="80" class="empty"/>
+<use href="#cell" x="480" y="100" class="empty"/>
+<use href="#cell" x="480" y="120" class="empty"/>
+<use href="#cell" x="500" y="0" class="empty"/>
+<use href="#cell" x="500" y="0" class="food" fill="#a79af7" style="animation:bite44 19.205s linear infinite"/>
+<use href="#cell" x="500" y="20" class="empty"/>
+<use href="#cell" x="500" y="40" class="empty"/>
+<use href="#cell" x="500" y="60" class="empty"/>
+<use href="#cell" x="500" y="80" class="empty"/>
+<use href="#cell" x="500" y="100" class="empty"/>
+<use href="#cell" x="500" y="120" class="empty"/>
+<use href="#cell" x="520" y="0" class="empty"/>
+<use href="#cell" x="520" y="20" class="empty"/>
+<use href="#cell" x="520" y="40" class="empty"/>
+<use href="#cell" x="520" y="60" class="empty"/>
+<use href="#cell" x="520" y="60" class="food" fill="#a79af7" style="animation:bite48 19.205s linear infinite"/>
+<use href="#cell" x="520" y="80" class="empty"/>
+<use href="#cell" x="520" y="100" class="empty"/>
+<use href="#cell" x="520" y="100" class="food" fill="#a79af7" style="animation:bite50 19.205s linear infinite"/>
+<use href="#cell" x="520" y="120" class="empty"/>
+<use href="#cell" x="540" y="0" class="empty"/>
+<use href="#cell" x="540" y="20" class="empty"/>
+<use href="#cell" x="540" y="20" class="food" fill="#a79af7" style="animation:bite57 19.205s linear infinite"/>
+<use href="#cell" x="540" y="40" class="empty"/>
+<use href="#cell" x="540" y="60" class="empty"/>
+<use href="#cell" x="540" y="80" class="empty"/>
+<use href="#cell" x="540" y="100" class="empty"/>
+<use href="#cell" x="540" y="100" class="food" fill="#a79af7" style="animation:bite53 19.205s linear infinite"/>
+<use href="#cell" x="540" y="120" class="empty"/>
+<use href="#cell" x="540" y="120" class="food" fill="#8265eb" style="animation:bite52 19.205s linear infinite"/>
+<use href="#cell" x="560" y="0" class="empty"/>
+<use href="#cell" x="560" y="20" class="empty"/>
+<use href="#cell" x="560" y="40" class="empty"/>
+<use href="#cell" x="560" y="60" class="empty"/>
+<use href="#cell" x="560" y="80" class="empty"/>
+<use href="#cell" x="560" y="100" class="empty"/>
+<use href="#cell" x="560" y="120" class="empty"/>
+<use href="#cell" x="580" y="0" class="empty"/>
+<use href="#cell" x="580" y="20" class="empty"/>
+<use href="#cell" x="580" y="40" class="empty"/>
+<use href="#cell" x="580" y="40" class="food" fill="#5951db" style="animation:bite66 19.205s linear infinite"/>
+<use href="#cell" x="580" y="60" class="empty"/>
+<use href="#cell" x="580" y="60" class="food" fill="#8265eb" style="animation:bite65 19.205s linear infinite"/>
+<use href="#cell" x="580" y="80" class="empty"/>
+<use href="#cell" x="580" y="80" class="food" fill="#a79af7" style="animation:bite64 19.205s linear infinite"/>
+<use href="#cell" x="580" y="100" class="empty"/>
+<use href="#cell" x="580" y="100" class="food" fill="#a79af7" style="animation:bite63 19.205s linear infinite"/>
+<use href="#cell" x="580" y="120" class="empty"/>
+<use href="#cell" x="600" y="0" class="empty"/>
+<use href="#cell" x="600" y="20" class="empty"/>
+<use href="#cell" x="600" y="40" class="empty"/>
+<use href="#cell" x="600" y="40" class="food" fill="#a79af7" style="animation:bite67 19.205s linear infinite"/>
+<use href="#cell" x="600" y="60" class="empty"/>
+<use href="#cell" x="600" y="80" class="empty"/>
+<use href="#cell" x="600" y="80" class="food" fill="#a79af7" style="animation:bite69 19.205s linear infinite"/>
+<use href="#cell" x="600" y="100" class="empty"/>
+<use href="#cell" x="600" y="100" class="food" fill="#8265eb" style="animation:bite70 19.205s linear infinite"/>
+<use href="#cell" x="600" y="120" class="empty"/>
+<use href="#cell" x="600" y="120" class="food" fill="#a79af7" style="animation:bite71 19.205s linear infinite"/>
+<use href="#cell" x="620" y="0" class="empty"/>
+<use href="#cell" x="620" y="20" class="empty"/>
+<use href="#cell" x="620" y="40" class="empty"/>
+<use href="#cell" x="620" y="60" class="empty"/>
+<use href="#cell" x="620" y="80" class="empty"/>
+<use href="#cell" x="620" y="100" class="empty"/>
+<use href="#cell" x="620" y="100" class="food" fill="#a79af7" style="animation:bite73 19.205s linear infinite"/>
+<use href="#cell" x="620" y="120" class="empty"/>
+<use href="#cell" x="620" y="120" class="food" fill="#a79af7" style="animation:bite72 19.205s linear infinite"/>
+<use href="#cell" x="640" y="0" class="empty"/>
+<use href="#cell" x="640" y="0" class="food" fill="#8265eb" style="animation:bite79 19.205s linear infinite"/>
+<use href="#cell" x="640" y="20" class="empty"/>
+<use href="#cell" x="640" y="20" class="food" fill="#4880f5" style="animation:bite80 19.205s linear infinite"/>
+<use href="#cell" x="640" y="40" class="empty"/>
+<use href="#cell" x="640" y="40" class="food" fill="#a79af7" style="animation:bite81 19.205s linear infinite"/>
+<use href="#cell" x="640" y="60" class="empty"/>
+<use href="#cell" x="640" y="80" class="empty"/>
+<use href="#cell" x="640" y="100" class="empty"/>
+<use href="#cell" x="640" y="100" class="food" fill="#a79af7" style="animation:bite84 19.205s linear infinite"/>
+<use href="#cell" x="640" y="120" class="empty"/>
+<use href="#cell" x="640" y="120" class="food" fill="#8265eb" style="animation:bite85 19.205s linear infinite"/>
+<use href="#cell" x="660" y="0" class="empty"/>
+<use href="#cell" x="660" y="20" class="empty"/>
+<use href="#cell" x="660" y="40" class="empty"/>
+<use href="#cell" x="660" y="60" class="empty"/>
+<use href="#cell" x="660" y="80" class="empty"/>
+<use href="#cell" x="660" y="80" class="food" fill="#a79af7" style="animation:bite88 19.205s linear infinite"/>
+<use href="#cell" x="660" y="100" class="empty"/>
+<use href="#cell" x="660" y="120" class="empty"/>
+<use href="#cell" x="680" y="0" class="empty"/>
+<use href="#cell" x="680" y="20" class="empty"/>
+<use href="#cell" x="680" y="40" class="empty"/>
+<use href="#cell" x="680" y="60" class="empty"/>
+<use href="#cell" x="680" y="60" class="food" fill="#a79af7" style="animation:bite90 19.205s linear infinite"/>
+<use href="#cell" x="680" y="80" class="empty"/>
+<use href="#cell" x="680" y="100" class="empty"/>
+<use href="#cell" x="680" y="120" class="empty"/>
+<use href="#cell" x="680" y="120" class="food" fill="#a79af7" style="animation:bite93 19.205s linear infinite"/>
+<use href="#cell" x="700" y="0" class="empty"/>
+<use href="#cell" x="700" y="0" class="food" fill="#a79af7" style="animation:bite100 19.205s linear infinite"/>
+<use href="#cell" x="700" y="20" class="empty"/>
+<use href="#cell" x="700" y="20" class="food" fill="#a79af7" style="animation:bite99 19.205s linear infinite"/>
+<use href="#cell" x="700" y="40" class="empty"/>
+<use href="#cell" x="700" y="60" class="empty"/>
+<use href="#cell" x="700" y="80" class="empty"/>
+<use href="#cell" x="700" y="80" class="food" fill="#a79af7" style="animation:bite96 19.205s linear infinite"/>
+<use href="#cell" x="700" y="100" class="empty"/>
+<use href="#cell" x="700" y="120" class="empty"/>
+<use href="#cell" x="720" y="0" class="empty"/>
+<use href="#cell" x="720" y="20" class="empty"/>
+<use href="#cell" x="720" y="40" class="empty"/>
+<use href="#cell" x="720" y="60" class="empty"/>
+<use href="#cell" x="720" y="80" class="empty"/>
+<use href="#cell" x="720" y="100" class="empty"/>
+<use href="#cell" x="720" y="120" class="empty"/>
+<use href="#cell" x="740" y="0" class="empty"/>
+<use href="#cell" x="740" y="20" class="empty"/>
+<use href="#cell" x="740" y="40" class="empty"/>
+<use href="#cell" x="740" y="60" class="empty"/>
+<use href="#cell" x="740" y="80" class="empty"/>
+<use href="#cell" x="740" y="100" class="empty"/>
+<use href="#cell" x="740" y="120" class="empty"/>
+<use href="#cell" x="760" y="0" class="empty"/>
+<use href="#cell" x="760" y="0" class="food" fill="#a79af7" style="animation:bite103 19.205s linear infinite"/>
+<use href="#cell" x="760" y="20" class="empty"/>
+<use href="#cell" x="760" y="20" class="food" fill="#a79af7" style="animation:bite104 19.205s linear infinite"/>
+<use href="#cell" x="760" y="40" class="empty"/>
+<use href="#cell" x="760" y="60" class="empty"/>
+<use href="#cell" x="760" y="60" class="food" fill="#a79af7" style="animation:bite106 19.205s linear infinite"/>
+<use href="#cell" x="760" y="80" class="empty"/>
+<use href="#cell" x="760" y="100" class="empty"/>
+<use href="#cell" x="760" y="120" class="empty"/>
+<use href="#cell" x="780" y="0" class="empty"/>
+<use href="#cell" x="780" y="20" class="empty"/>
+<use href="#cell" x="780" y="40" class="empty"/>
+<use href="#cell" x="780" y="60" class="empty"/>
+<use href="#cell" x="780" y="80" class="empty"/>
+<use href="#cell" x="780" y="100" class="empty"/>
+<use href="#cell" x="780" y="120" class="empty"/>
+<use href="#cell" x="800" y="0" class="empty"/>
+<use href="#cell" x="800" y="20" class="empty"/>
+<use href="#cell" x="800" y="40" class="empty"/>
+<use href="#cell" x="800" y="60" class="empty"/>
+<use href="#cell" x="800" y="80" class="empty"/>
+<use href="#cell" x="800" y="100" class="empty"/>
+<use href="#cell" x="800" y="120" class="empty"/>
+<use href="#cell" x="800" y="120" class="food" fill="#a79af7" style="animation:bite111 19.205s linear infinite"/>
+<use href="#cell" x="820" y="0" class="empty"/>
+<use href="#cell" x="820" y="20" class="empty"/>
+<use href="#cell" x="820" y="40" class="empty"/>
+<use href="#cell" x="820" y="60" class="empty"/>
+<use href="#cell" x="820" y="80" class="empty"/>
+<use href="#cell" x="820" y="100" class="empty"/>
+<use href="#cell" x="820" y="120" class="empty"/>
+<use href="#cell" x="840" y="0" class="empty"/>
+<use href="#cell" x="840" y="20" class="empty"/>
+<use href="#cell" x="840" y="20" class="food" fill="#a79af7" style="animation:bite118 19.205s linear infinite"/>
+<use href="#cell" x="840" y="40" class="empty"/>
+<use href="#cell" x="840" y="60" class="empty"/>
+<use href="#cell" x="840" y="80" class="empty"/>
+<use href="#cell" x="840" y="100" class="empty"/>
+<use href="#cell" x="840" y="120" class="empty"/>
+<use href="#cell" x="860" y="0" class="empty"/>
+<use href="#cell" x="860" y="20" class="empty"/>
+<use href="#cell" x="860" y="40" class="empty"/>
+<use href="#cell" x="860" y="40" class="food" fill="#a79af7" style="animation:bite120 19.205s linear infinite"/>
+<use href="#cell" x="860" y="60" class="empty"/>
+<use href="#cell" x="860" y="80" class="empty"/>
+<use href="#cell" x="860" y="100" class="empty"/>
+<use href="#cell" x="860" y="120" class="empty"/>
+<use href="#cell" x="880" y="0" class="empty"/>
+<use href="#cell" x="880" y="20" class="empty"/>
+<use href="#cell" x="880" y="40" class="empty"/>
+<use href="#cell" x="880" y="60" class="empty"/>
+<use href="#cell" x="880" y="80" class="empty"/>
+<use href="#cell" x="880" y="80" class="food" fill="#a79af7" style="animation:bite123 19.205s linear infinite"/>
+<use href="#cell" x="880" y="100" class="empty"/>
+<use href="#cell" x="880" y="100" class="food" fill="#8265eb" style="animation:bite124 19.205s linear infinite"/>
+<use href="#cell" x="880" y="120" class="empty"/>
+<use href="#cell" x="900" y="0" class="empty"/>
+<use href="#cell" x="900" y="20" class="empty"/>
+<use href="#cell" x="900" y="40" class="empty"/>
+<use href="#cell" x="900" y="60" class="empty"/>
+<use href="#cell" x="900" y="80" class="empty"/>
+<use href="#cell" x="900" y="80" class="food" fill="#a79af7" style="animation:bite126 19.205s linear infinite"/>
+<use href="#cell" x="900" y="100" class="empty"/>
+<use href="#cell" x="900" y="100" class="food" fill="#a79af7" style="animation:bite125 19.205s linear infinite"/>
+<use href="#cell" x="900" y="120" class="empty"/>
+<use href="#cell" x="920" y="0" class="empty"/>
+<use href="#cell" x="920" y="20" class="empty"/>
+<use href="#cell" x="920" y="40" class="empty"/>
+<use href="#cell" x="920" y="60" class="empty"/>
+<use href="#cell" x="920" y="80" class="empty"/>
+<use href="#cell" x="920" y="100" class="empty"/>
+<use href="#cell" x="920" y="120" class="empty"/>
+<use href="#cell" x="940" y="0" class="empty"/>
+<use href="#cell" x="940" y="20" class="empty"/>
+<use href="#cell" x="940" y="40" class="empty"/>
+<use href="#cell" x="940" y="60" class="empty"/>
+<use href="#cell" x="940" y="80" class="empty"/>
+<use href="#cell" x="940" y="100" class="empty"/>
+<use href="#cell" x="940" y="120" class="empty"/>
+<use href="#cell" x="960" y="0" class="empty"/>
+<use href="#cell" x="960" y="20" class="empty"/>
+<use href="#cell" x="960" y="40" class="empty"/>
+<use href="#cell" x="960" y="60" class="empty"/>
+<use href="#cell" x="960" y="80" class="empty"/>
+<use href="#cell" x="960" y="100" class="empty"/>
+<use href="#cell" x="960" y="120" class="empty"/>
+<use href="#cell" x="980" y="0" class="empty"/>
+<use href="#cell" x="980" y="20" class="empty"/>
+<use href="#cell" x="980" y="40" class="empty"/>
+<use href="#cell" x="980" y="60" class="empty"/>
+<use href="#cell" x="980" y="80" class="empty"/>
+<use href="#cell" x="980" y="100" class="empty"/>
+<use href="#cell" x="980" y="120" class="empty"/>
+<use href="#cell" x="1000" y="0" class="empty"/>
+<use href="#cell" x="1000" y="20" class="empty"/>
+<use href="#cell" x="1000" y="40" class="empty"/>
+<use href="#cell" x="1000" y="60" class="empty"/>
+<use href="#cell" x="1000" y="60" class="food" fill="#a79af7" style="animation:bite132 19.205s linear infinite"/>
+<use href="#cell" x="1000" y="80" class="empty"/>
+<use href="#cell" x="1000" y="80" class="food" fill="#a79af7" style="animation:bite131 19.205s linear infinite"/>
+<use href="#cell" x="1000" y="100" class="empty"/>
+<use href="#cell" x="1000" y="120" class="empty"/>
+<use href="#cell" x="1020" y="0" class="empty"/>
+<use href="#cell" x="1020" y="0" class="food" fill="#a79af7" style="animation:bite136 19.205s linear infinite"/>
+<use href="#cell" x="1020" y="20" class="empty"/>
+<use href="#cell" x="1020" y="40" class="empty"/>
+<use href="#cell" x="1020" y="40" class="food" fill="#a79af7" style="animation:bite134 19.205s linear infinite"/>
+<use href="#cell" x="1020" y="60" class="empty"/>
+<use href="#cell" x="1020" y="80" class="empty"/>
+<use href="#cell" x="1020" y="100" class="empty"/>
+<use href="#cell" x="1020" y="120" class="empty"/>
+<use href="#cell" x="1040" y="0" class="empty"/>
+<use href="#cell" x="1040" y="0" class="food" fill="#4880f5" style="animation:bite137 19.205s linear infinite"/>
+<g class="snake" style="animation-delay:1.035s">
+<rect x="-4.5" y="-4.5" width="9" height="9" rx="3.6" fill="#8364eb"/>
+</g>
+<g class="snake" style="animation-delay:0.920s">
+<rect x="-5.0" y="-5.0" width="10" height="10" rx="4.0" fill="#9363f1"/>
+</g>
+<g class="snake" style="animation-delay:0.805s">
+<rect x="-5.5" y="-5.5" width="11" height="11" rx="4.4" fill="#a560f4"/>
+</g>
+<g class="snake" style="animation-delay:0.690s">
+<rect x="-6.0" y="-6.0" width="12" height="12" rx="4.8" fill="#be5cee"/>
+</g>
+<g class="snake" style="animation-delay:0.575s">
+<rect x="-6.5" y="-6.5" width="13" height="13" rx="5.2" fill="#d959e4"/>
+</g>
+<g class="snake" style="animation-delay:0.460s">
+<rect x="-7.0" y="-7.0" width="14" height="14" rx="5.6" fill="#ef57cd"/>
+</g>
+<g class="snake" style="animation-delay:0.345s">
+<rect x="-7.5" y="-7.5" width="15" height="15" rx="6.0" fill="#fc63b0"/>
+</g>
+<g class="snake" style="animation-delay:0.230s">
+<rect x="-8.0" y="-8.0" width="16" height="16" rx="6.4" fill="#ff7392"/>
+</g>
+<g class="snake" style="animation-delay:0.115s">
+<rect x="-8.5" y="-8.5" width="17" height="17" rx="6.8" fill="#ff886f"/>
+</g>
+<g class="snake" style="animation-delay:0.000s">
+<rect x="-9.0" y="-9.0" width="18" height="18" rx="7.2" fill="#ffad55"/>
+<circle cx="3" cy="-3.5" r="1.8" fill="#251844"/>
+<circle cx="3" cy="3.5" r="1.8" fill="#251844"/>
+</g>
+</svg>
