@@ -523,6 +523,7 @@
 <use href="#cell" x="1040" y="40" class="empty"/>
 <use href="#cell" x="1040" y="60" class="empty"/>
 <use href="#cell" x="1040" y="60" class="food" fill="#a79af7" style="animation:bite140 19.550s linear infinite"/>
+<use href="#cell" x="1040" y="80" class="empty"/>
 <g class="snake" style="animation-delay:1.035s">
 <rect x="-4.5" y="-4.5" width="9" height="9" rx="3.6" fill="#8364eb"/>
 </g>
