@@ -4,7 +4,7 @@
 </picture>
 
 <!-- releases:start -->
-Codex 任务完成响一声，等你回复响两声。<br>**[安装叮咚](https://marketplace.visualstudio.com/items?itemName=Longlan.codex-chime)** · [源码](https://github.com/xxvcc/codex-chime) · [v1.6.1](https://github.com/xxvcc/codex-chime/releases/tag/v1.6.1)　VS Code (Win)
+Codex 任务完成响一声，等你回复响两声。<br>**[安装叮咚](https://marketplace.visualstudio.com/items?itemName=Longlan.codex-chime)** · [源码](https://github.com/xxvcc/codex-chime) · [v1.12.0](https://github.com/xxvcc/codex-chime/releases/tag/v1.12.0)　VS Code (Win)
 
 ### 我的开源工具箱
 
